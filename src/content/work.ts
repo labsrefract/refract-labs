@@ -35,7 +35,7 @@ export const caseStudies: CaseStudy[] = [
       "Visitors can browse the work and send a quote from highlandglaziers.app instead of waiting on a brochure or a call.",
     stack: ["React", "Vite"],
     url: "https://highlandglaziers.app",
-    image: workShot("v1788878997", "highlandglaziers.png"),
+    image: workShot("v1796343438", "updatedhg_rhvvdk.png", CLOUDINARY_DF9),
   },
   {
     slug: "nairobi-curtains",
